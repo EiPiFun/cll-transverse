@@ -42,7 +42,7 @@ plt.scatter(x1,y1)
 plt.scatter(x1,y2)
 
 #plt.title(chart_title, fontsize=20)
-#plt.legend(legend_array, fontsize=20)
+plt.legend(legend_array, fontsize=20)
 
 plt.tick_params(labelsize=20)
 plt.xlabel(chart_xlabel, fontsize=20)
